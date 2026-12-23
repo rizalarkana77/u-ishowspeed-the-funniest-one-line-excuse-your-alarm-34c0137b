@@ -9,9 +9,8 @@ Entry for the make.fun competition
 
 One line, in the alarm clock's own wounded voice:
 
-> I promise I rang at seven o'clock this morning, but you simply
-> turned my ringing into background music for a dream where you
-> had already arrived at work.
+> I did ring — you turned me into background music for a dream
+> where you were already at work.
 
 No stock pun about snoozing. The alarm did its job; its owner
 absorbed the ringing into a dream, demoted it to background

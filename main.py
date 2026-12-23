@@ -14,14 +14,14 @@ import sys
 LIMIT = 160
 
 # The beats of the excuse, in the order the alarm pleads them.
-CLAIM = "I promise I rang at seven o'clock this morning"
-TWIST = "but you simply turned my ringing into background music for a dream"
-PUNCH = "where you had already arrived at work."
+CLAIM = "I did ring"
+TWIST = "you turned me into background music for a dream"
+PUNCH = "where you were already at work."
 
 
 def build_text() -> str:
     """Assemble the claim, the twist, and the punch."""
-    return f"{CLAIM}, {TWIST} {PUNCH}"
+    return f"{CLAIM} \u2014 {TWIST} {PUNCH}"
 
 
 def validate(text: str) -> str:
@@ -35,9 +35,9 @@ def validate(text: str) -> str:
     for beat in (CLAIM, TWIST, PUNCH):
         if beat not in text:
             raise ValueError(f"beat missing from text: {beat}")
-    if "rang" not in text or "dream" not in text:
+    if "ring" not in text or "dream" not in text:
         raise ValueError("the excuse must ring, then be dreamed away")
-    if not text.endswith("already arrived at work."):
+    if not text.endswith("already at work."):
         raise ValueError("the laugh must land in the last words")
     return text
 
